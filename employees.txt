@@ -1,0 +1,5 @@
+Id,Name,DepartmentId,Salary,Joining Date
+1,John Doe,2,17000,2024-02-01
+2,Sarah Johnson,1,20000,2022-02-04
+1,John Doe,1,18000,2020-02-01
+4,Mohamed Test,2,19000,2021-03-01
